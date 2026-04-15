@@ -1,0 +1,34 @@
+.value-proposition {
+  background: var(--white);
+}
+
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.value-item {
+  text-align: center;
+  padding: 32px 24px;
+}
+
+.value-icon {
+  color: var(--highlight);
+  margin-bottom: 20px;
+}
+
+.value-item h3 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.value-item p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .value-grid {
+    grid-template-columns: 1fr;
+  }
+}
