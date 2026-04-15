@@ -14,10 +14,12 @@ const Footer = ({ contact }) => {
           <div className="footer-section">
             <h4>Quick Links</h4>
             <nav className="footer-nav">
-              <a href="#services">Services</a>
+              <a href="#home">Home</a>
+              <a href="#workshops">Workshops</a>
               <a href="#about">About</a>
-              <a href="#testimonials">Testimonials</a>
-              <a href="#insights">Insights</a>
+              <a href="#blog">Blog & Articles</a>
+              <a href="#gallery">Gallery</a>
+              <a href="#events">Events</a>
             </nav>
           </div>
           
