@@ -21,6 +21,19 @@ function App() {
       <div className="app-aurora app-aurora-left" aria-hidden="true" />
       <div className="app-aurora app-aurora-right" aria-hidden="true" />
       <div className="app-grid" aria-hidden="true" />
+      <div className="app-depth app-depth-left" aria-hidden="true">
+        <span className="depth-orbit depth-orbit-large" />
+        <span className="depth-card depth-card-blue" />
+        <span className="depth-dot depth-dot-blue" />
+      </div>
+      <div className="app-depth app-depth-right" aria-hidden="true">
+        <span className="depth-orbit depth-orbit-small" />
+        <span className="depth-card depth-card-saffron" />
+        <span className="depth-dot depth-dot-saffron" />
+      </div>
+      <div className="app-depth app-depth-bottom" aria-hidden="true">
+        <span className="depth-plane" />
+      </div>
       <Navbar />
       <Hero data={siteData.hero} metrics={heroMetrics} />
       <Trust data={siteData.trust} />
