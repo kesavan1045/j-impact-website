@@ -1,7 +1,9 @@
 .insight-card {
-  background: var(--bg-white);
+  background:
+    linear-gradient(180deg, rgba(22, 89, 167, 0.03), rgba(255, 255, 255, 0.92)),
+    var(--bg-white);
   padding: 32px;
-  border-radius: 12px;
+  border-radius: 28px;
   border: 1px solid var(--border);
   transition: all 0.3s ease;
   display: flex;
@@ -9,6 +11,7 @@
   gap: 16px;
   position: relative;
   overflow: hidden;
+  box-shadow: var(--shadow-sm);
 }
 
 .insight-card::before {
@@ -27,7 +30,7 @@
 .insight-card:hover {
   transform: translateY(-8px);
   box-shadow: var(--shadow-md);
-  border-color: var(--accent);
+  border-color: rgba(22, 89, 167, 0.18);
 }
 
 .insight-card:hover::before {
@@ -37,13 +40,13 @@
 .insight-category {
   display: inline-block;
   padding: 6px 14px;
-  background: linear-gradient(135deg, rgba(255, 152, 0, 0.1), rgba(255, 152, 0, 0.05));
-  color: var(--accent);
+  background: linear-gradient(135deg, rgba(22, 89, 167, 0.1), rgba(22, 89, 167, 0.04));
+  color: var(--primary-dark);
   font-size: 0.8rem;
   font-weight: 700;
   border-radius: 20px;
   width: fit-content;
-  border: 1px solid rgba(255, 152, 0, 0.2);
+  border: 1px solid rgba(22, 89, 167, 0.12);
   letter-spacing: 0.5px;
   text-transform: uppercase;
 }
@@ -51,13 +54,13 @@
 .insight-card h3 {
   font-size: 1.25rem;
   margin: 0;
-  color: var(--primary);
+  color: var(--text-dark);
   transition: color 0.3s ease;
   line-height: 1.4;
 }
 
 .insight-card:hover h3 {
-  color: var(--accent);
+  color: var(--primary-dark);
 }
 
 .insight-card p {
@@ -80,7 +83,7 @@
 
 .insight-link:hover {
   gap: 12px;
-  color: var(--primary);
+  color: var(--primary-dark);
 }
 
 @media (max-width: 768px) {

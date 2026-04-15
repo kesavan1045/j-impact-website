@@ -1,5 +1,4 @@
 .testimonials {
-  background: linear-gradient(180deg, var(--bg-white) 0%, var(--bg-light) 100%);
   position: relative;
 }
 
@@ -10,13 +9,13 @@
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  background: linear-gradient(90deg, transparent, rgba(105, 228, 255, 0.24), transparent);
 }
 
 .testimonials-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 32px;
+  gap: 24px;
 }
 
 @media (max-width: 768px) {

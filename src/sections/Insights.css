@@ -1,5 +1,4 @@
 .insights {
-  background: var(--bg-white);
   position: relative;
 }
 
@@ -10,13 +9,13 @@
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  background: linear-gradient(90deg, transparent, rgba(255, 181, 116, 0.24), transparent);
 }
 
 .insights-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 32px;
+  gap: 24px;
 }
 
 @media (max-width: 768px) {

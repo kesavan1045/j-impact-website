@@ -9,10 +9,10 @@ const CTA = ({ data }) => {
           <h2>{data.title}</h2>
           <p>{data.description}</p>
           <div className="contact-info">
-            <p className="contact-phone">Phone: {data.phone}</p>
-            <p className="contact-email">Email: {data.email}</p>
+            <a href={`tel:${data.phone}`} className="contact-phone">Phone: {data.phone}</a>
+            <a href={`mailto:${data.email}`} className="contact-email">Email: {data.email}</a>
           </div>
-          <Button variant="primary">{data.buttonText}</Button>
+          <Button variant="primary" href={`mailto:${data.email}`}>{data.buttonText}</Button>
         </div>
       </div>
     </section>

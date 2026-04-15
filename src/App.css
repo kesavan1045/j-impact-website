@@ -1,7 +1,47 @@
 .app {
   min-height: 100vh;
+  position: relative;
+  overflow: clip;
+  isolation: isolate;
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+.app-aurora,
+.app-grid {
+  pointer-events: none;
+  position: fixed;
+  z-index: -2;
+}
+
+.app-aurora {
+  width: 38rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.2;
+}
+
+.app-aurora-left {
+  top: -12rem;
+  left: -14rem;
+  background: radial-gradient(circle, rgba(22, 89, 167, 0.28) 0%, rgba(255, 255, 255, 0) 72%);
+}
+
+.app-aurora-right {
+  right: -12rem;
+  top: 22rem;
+  background: radial-gradient(circle, rgba(242, 140, 40, 0.24) 0%, rgba(255, 255, 255, 0) 74%);
+}
+
+.app-grid {
+  inset: 0;
+  z-index: -3;
+  background-image:
+    linear-gradient(rgba(22, 89, 167, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22, 89, 167, 0.025) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.8), transparent 85%);
 }

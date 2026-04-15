@@ -2,6 +2,8 @@ import { Mail, Phone, Globe, MessageCircle } from 'lucide-react';
 import './Footer.css';
 
 const Footer = ({ contact }) => {
+  const year = new Date().getFullYear();
+
   return (
     <footer className="footer">
       <div className="container">
@@ -15,8 +17,8 @@ const Footer = ({ contact }) => {
             <h4>Quick Links</h4>
             <nav className="footer-nav">
               <a href="#home">Home</a>
-              <a href="#workshops">Workshops</a>
               <a href="#about">About</a>
+              <a href="#workshops">Workshops</a>
               <a href="#blog">Blog & Articles</a>
               <a href="#gallery">Gallery</a>
               <a href="#events">Events</a>
@@ -51,7 +53,7 @@ const Footer = ({ contact }) => {
         </div>
         
         <div className="footer-bottom">
-          <p>&copy; 2024 Arun Divakaran. All rights reserved.</p>
+          <p>&copy; {year} Arun Divakaran. All rights reserved.</p>
         </div>
       </div>
     </footer>

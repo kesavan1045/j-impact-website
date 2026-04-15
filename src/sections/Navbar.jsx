@@ -1,6 +1,5 @@
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
-import Button from '../components/Button';
 import './Navbar.css';
 
 const Navbar = () => {
@@ -20,7 +19,10 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="container">
         <div className="navbar-content">
-          <a href="#home" className="navbar-brand">J-Impact</a>
+          <a href="#home" className="navbar-brand">
+            <span>J-Impact</span>
+            <small>Creative Learning</small>
+          </a>
           
           <div className={`navbar-menu ${isOpen ? 'active' : ''}`}>
             {navLinks.map((link, index) => (
@@ -28,7 +30,11 @@ const Navbar = () => {
             ))}
           </div>
 
-          <button className="navbar-toggle" onClick={() => setIsOpen(!isOpen)}>
+          <button
+            className="navbar-toggle"
+            onClick={() => setIsOpen(!isOpen)}
+            aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
